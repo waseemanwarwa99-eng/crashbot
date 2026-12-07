@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --no-audit --no-fund
+      - run: npm install --legacy-peer-deps --no-audit --no-fund
       - run: npx vite build --base=./
       - run: mkdir -p android-host/app/src/main/assets/webapp
       - run: cp -r dist/. android-host/app/src/main/assets/webapp/
